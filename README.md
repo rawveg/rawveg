@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [The Unproven Cure](https://dev.to/rawveg/the-unproven-cure-15i7)
 - [Rehired by the Machine That Fired You: How AI Boomerangs Work](https://smarterarticles.co.uk/rehired-by-the-machine-that-fired-you-how-ai-boomerangs-work?pk_campaign=rss-feed)
 - [No Attacker, No Provider](https://dev.to/rawveg/no-attacker-no-provider-1j0c)
 - [AI in Schools Without Rules: Why Student Data Is Already Exposed](https://smarterarticles.co.uk/ai-in-schools-without-rules-why-student-data-is-already-exposed?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Six Words and a Login](https://dev.to/rawveg/six-words-and-a-login-4p1e)
 - [AI Rebounding: Why Companies Are Rehiring the Workers They Cut](https://smarterarticles.co.uk/ai-rebounding-why-companies-are-rehiring-the-workers-they-cut?pk_campaign=rss-feed)
 - [The Age Penalty](https://dev.to/rawveg/the-age-penalty-3ke7)
-- [Mass AI Job Losses Have Not Arrived: The Fear Has](https://smarterarticles.co.uk/mass-ai-job-losses-have-not-arrived-the-fear-has?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
