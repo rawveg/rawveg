@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Rehired by the Machine That Fired You: How AI Boomerangs Work](https://smarterarticles.co.uk/rehired-by-the-machine-that-fired-you-how-ai-boomerangs-work?pk_campaign=rss-feed)
 - [No Attacker, No Provider](https://dev.to/rawveg/no-attacker-no-provider-1j0c)
 - [AI in Schools Without Rules: Why Student Data Is Already Exposed](https://smarterarticles.co.uk/ai-in-schools-without-rules-why-student-data-is-already-exposed?pk_campaign=rss-feed)
 - [The Exported Thirst](https://dev.to/rawveg/the-exported-thirst-163i)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [AI Rebounding: Why Companies Are Rehiring the Workers They Cut](https://smarterarticles.co.uk/ai-rebounding-why-companies-are-rehiring-the-workers-they-cut?pk_campaign=rss-feed)
 - [The Age Penalty](https://dev.to/rawveg/the-age-penalty-3ke7)
 - [Mass AI Job Losses Have Not Arrived: The Fear Has](https://smarterarticles.co.uk/mass-ai-job-losses-have-not-arrived-the-fear-has?pk_campaign=rss-feed)
-- [The Barren Mountain Got a Data Centre](https://dev.to/rawveg/the-barren-mountain-got-a-data-centre-4mge)
 <!-- BLOG-POST-LIST:END -->
