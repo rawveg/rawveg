@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Two Minutes a Week](https://dev.to/rawveg/two-minutes-a-week-4ba6)
 - [Facial Recognition in Shops: Who Answers for the Four-Second Alert](https://smarterarticles.co.uk/facial-recognition-in-shops-who-answers-for-the-four-second-alert?pk_campaign=rss-feed)
 - [The Unproven Cure](https://dev.to/rawveg/the-unproven-cure-15i7)
 - [Rehired by the Machine That Fired You: How AI Boomerangs Work](https://smarterarticles.co.uk/rehired-by-the-machine-that-fired-you-how-ai-boomerangs-work?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [No Better Than a Notebook](https://dev.to/rawveg/no-better-than-a-notebook-3i3b)
 - [No Robo Bosses Act: Why a Human Signature Is Not a Decision](https://smarterarticles.co.uk/no-robo-bosses-act-why-a-human-signature-is-not-a-decision?pk_campaign=rss-feed)
 - [Six Words and a Login](https://dev.to/rawveg/six-words-and-a-login-4p1e)
-- [AI Rebounding: Why Companies Are Rehiring the Workers They Cut](https://smarterarticles.co.uk/ai-rebounding-why-companies-are-rehiring-the-workers-they-cut?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
