@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [AI at Work: Why Nobody Needs You Anymore](https://smarterarticles.co.uk/ai-at-work-why-nobody-needs-you-anymore?pk_campaign=rss-feed)
 - [Two Minutes a Week](https://dev.to/rawveg/two-minutes-a-week-4ba6)
 - [Facial Recognition in Shops: Who Answers for the Four-Second Alert](https://smarterarticles.co.uk/facial-recognition-in-shops-who-answers-for-the-four-second-alert?pk_campaign=rss-feed)
 - [The Unproven Cure](https://dev.to/rawveg/the-unproven-cure-15i7)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Who Draws the Next Gruffalo: Why AI Cannot Replace the Illustrator](https://smarterarticles.co.uk/who-draws-the-next-gruffalo-why-ai-cannot-replace-the-illustrator?pk_campaign=rss-feed)
 - [No Better Than a Notebook](https://dev.to/rawveg/no-better-than-a-notebook-3i3b)
 - [No Robo Bosses Act: Why a Human Signature Is Not a Decision](https://smarterarticles.co.uk/no-robo-bosses-act-why-a-human-signature-is-not-a-decision?pk_campaign=rss-feed)
-- [Six Words and a Login](https://dev.to/rawveg/six-words-and-a-login-4p1e)
 <!-- BLOG-POST-LIST:END -->
