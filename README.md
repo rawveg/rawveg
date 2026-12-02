@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [AI Writes the Police Report](https://dev.to/rawveg/ai-writes-the-police-report-1e25)
 - [AI Helped You Make It: Why Your Work Feels Less Yours](https://smarterarticles.co.uk/ai-helped-you-make-it-why-your-work-feels-less-yours?pk_campaign=rss-feed)
 - [Housefishing: The Deceptive Side of Rental Listings - SmarterArticles S1E32](https://dev.to/rawveg/housefishing-the-deceptive-side-of-rental-listings-smarterarticles-s1e32-3i3)
 - [Rejected in Thirty Seconds](https://dev.to/rawveg/rejected-in-thirty-seconds-1f6n)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Forty Perfect Scores](https://dev.to/rawveg/forty-perfect-scores-2784)
 - [Your Doctor Is Being Cloned: Who Should Pay for the Fake](https://smarterarticles.co.uk/your-doctor-is-being-cloned-who-should-pay-for-the-fake?pk_campaign=rss-feed)
 - [Digital Natives: Vulnerable Targets in a Scam-Filled World - SmarterArticles S1E31](https://dev.to/rawveg/digital-natives-vulnerable-targets-in-a-scam-filled-world-smarterarticles-s1e31-51fm)
-- [Botsitting](https://dev.to/rawveg/botsitting-1e)
 <!-- BLOG-POST-LIST:END -->
