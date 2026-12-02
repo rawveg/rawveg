@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Housefishing: The Deceptive Side of Rental Listings - SmarterArticles S1E32](https://dev.to/rawveg/housefishing-the-deceptive-side-of-rental-listings-smarterarticles-s1e32-3i3)
 - [Rejected in Thirty Seconds](https://dev.to/rawveg/rejected-in-thirty-seconds-1f6n)
 - [AI at Work: Why Nobody Needs You Anymore](https://smarterarticles.co.uk/ai-at-work-why-nobody-needs-you-anymore?pk_campaign=rss-feed)
 - [Two Minutes a Week](https://dev.to/rawveg/two-minutes-a-week-4ba6)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Digital Natives: Vulnerable Targets in a Scam-Filled World - SmarterArticles S1E31](https://dev.to/rawveg/digital-natives-vulnerable-targets-in-a-scam-filled-world-smarterarticles-s1e31-51fm)
 - [Botsitting](https://dev.to/rawveg/botsitting-1e)
 - [Who Draws the Next Gruffalo: Why AI Cannot Replace the Illustrator](https://smarterarticles.co.uk/who-draws-the-next-gruffalo-why-ai-cannot-replace-the-illustrator?pk_campaign=rss-feed)
-- [No Better Than a Notebook](https://dev.to/rawveg/no-better-than-a-notebook-3i3b)
 <!-- BLOG-POST-LIST:END -->
