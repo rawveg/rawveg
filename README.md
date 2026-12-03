@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [The Camouflage Hoodie](https://dev.to/rawveg/the-camouflage-hoodie-2ij9)
 - [Your Expertise Is Now a Commodity: What the Upwork Data Reveals](https://smarterarticles.co.uk/your-expertise-is-now-a-commodity-what-the-upwork-data-reveals?pk_campaign=rss-feed)
 - [AI Writes the Police Report](https://dev.to/rawveg/ai-writes-the-police-report-1e25)
 - [AI Helped You Make It: Why Your Work Feels Less Yours](https://smarterarticles.co.uk/ai-helped-you-make-it-why-your-work-feels-less-yours?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [The Grief Nobody Counted](https://dev.to/rawveg/the-grief-nobody-counted-1o3e)
 - [A Trailer, a Cover, a Voice: The Rights You Never Bought](https://smarterarticles.co.uk/a-trailer-a-cover-a-voice-the-rights-you-never-bought?pk_campaign=rss-feed)
 - [Forty Perfect Scores](https://dev.to/rawveg/forty-perfect-scores-2784)
-- [Your Doctor Is Being Cloned: Who Should Pay for the Fake](https://smarterarticles.co.uk/your-doctor-is-being-cloned-who-should-pay-for-the-fake?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
