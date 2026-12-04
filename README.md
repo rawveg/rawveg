@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [AI Takes the Meaning First: The Harm Before the Job Loss](https://smarterarticles.co.uk/ai-takes-the-meaning-first-the-harm-before-the-job-loss?pk_campaign=rss-feed)
 - [The Camouflage Hoodie](https://dev.to/rawveg/the-camouflage-hoodie-2ij9)
 - [Your Expertise Is Now a Commodity: What the Upwork Data Reveals](https://smarterarticles.co.uk/your-expertise-is-now-a-commodity-what-the-upwork-data-reveals?pk_campaign=rss-feed)
 - [AI Writes the Police Report](https://dev.to/rawveg/ai-writes-the-police-report-1e25)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Medical AI Passed the Audit: The Team Still Sorted Patients by Race](https://smarterarticles.co.uk/medical-ai-passed-the-audit-the-team-still-sorted-patients-by-race?pk_campaign=rss-feed)
 - [The Grief Nobody Counted](https://dev.to/rawveg/the-grief-nobody-counted-1o3e)
 - [A Trailer, a Cover, a Voice: The Rights You Never Bought](https://smarterarticles.co.uk/a-trailer-a-cover-a-voice-the-rights-you-never-bought?pk_campaign=rss-feed)
-- [Forty Perfect Scores](https://dev.to/rawveg/forty-perfect-scores-2784)
 <!-- BLOG-POST-LIST:END -->
