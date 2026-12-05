@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Landlord of the AI Economy](https://dev.to/rawveg/landlord-of-the-ai-economy-58lh)
 - [The Output Standard: Better AI Artefacts, Worse Human Thinkers](https://smarterarticles.co.uk/the-output-standard-better-ai-artefacts-worse-human-thinkers?pk_campaign=rss-feed)
 - [Fourteen Days to Object](https://dev.to/rawveg/fourteen-days-to-object-3c7e)
 - [AI Takes the Meaning First: The Harm Before the Job Loss](https://smarterarticles.co.uk/ai-takes-the-meaning-first-the-harm-before-the-job-loss?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [The Exported Thirst](https://dev.to/rawveg/the-exported-thirst-163i)
 - [AI Agents Overstep One in Five: Why Prompts Cannot Hold the Line](https://smarterarticles.co.uk/ai-agents-overstep-one-in-five-why-prompts-cannot-hold-the-line?pk_campaign=rss-feed)
 - [The Fluency Trap](https://dev.to/rawveg/the-fluency-trap-29b7)
-- [Medical AI Passed the Audit: The Team Still Sorted Patients by Race](https://smarterarticles.co.uk/medical-ai-passed-the-audit-the-team-still-sorted-patients-by-race?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
