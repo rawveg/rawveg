@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [The Redundant Expert](https://dev.to/rawveg/the-redundant-expert-bmg)
 - [Confess and Pay: How AI Disclosure Became a Reputational Fine](https://smarterarticles.co.uk/confess-and-pay-how-ai-disclosure-became-a-reputational-fine?pk_campaign=rss-feed)
 - [Landlord of the AI Economy](https://dev.to/rawveg/landlord-of-the-ai-economy-58lh)
 - [The Output Standard: Better AI Artefacts, Worse Human Thinkers](https://smarterarticles.co.uk/the-output-standard-better-ai-artefacts-worse-human-thinkers?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [No Attacker, No Provider](https://dev.to/rawveg/no-attacker-no-provider-1j0c)
 - [AI in Schools Without Rules: Why Student Data Is Already Exposed](https://smarterarticles.co.uk/ai-in-schools-without-rules-why-student-data-is-already-exposed?pk_campaign=rss-feed)
 - [The Exported Thirst](https://dev.to/rawveg/the-exported-thirst-163i)
-- [AI Agents Overstep One in Five: Why Prompts Cannot Hold the Line](https://smarterarticles.co.uk/ai-agents-overstep-one-in-five-why-prompts-cannot-hold-the-line?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
