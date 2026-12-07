@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [One Sad Paragraph: How Emotional Context Steers Your AI Agent](https://smarterarticles.co.uk/one-sad-paragraph-how-emotional-context-steers-your-ai-agent?pk_campaign=rss-feed)
 - [The Redundant Expert](https://dev.to/rawveg/the-redundant-expert-bmg)
 - [Confess and Pay: How AI Disclosure Became a Reputational Fine](https://smarterarticles.co.uk/confess-and-pay-how-ai-disclosure-became-a-reputational-fine?pk_campaign=rss-feed)
 - [Landlord of the AI Economy](https://dev.to/rawveg/landlord-of-the-ai-economy-58lh)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Rehired by the Machine That Fired You: How AI Boomerangs Work](https://smarterarticles.co.uk/rehired-by-the-machine-that-fired-you-how-ai-boomerangs-work?pk_campaign=rss-feed)
 - [No Attacker, No Provider](https://dev.to/rawveg/no-attacker-no-provider-1j0c)
 - [AI in Schools Without Rules: Why Student Data Is Already Exposed](https://smarterarticles.co.uk/ai-in-schools-without-rules-why-student-data-is-already-exposed?pk_campaign=rss-feed)
-- [The Exported Thirst](https://dev.to/rawveg/the-exported-thirst-163i)
 <!-- BLOG-POST-LIST:END -->
