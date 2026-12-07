@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Milestones](https://dev.to/rawveg/milestones-155l)
 - [Tasmania&#39;s AI Facilities: A Call for Transparency and Oversight - SmarterArticles S1E33](https://dev.to/rawveg/tasmanias-ai-facilities-a-call-for-transparency-and-oversight-smarterarticles-s1e33-19l3)
 - [Fruit Love Island and Dickens](https://dev.to/rawveg/fruit-love-island-and-dickens-15g6)
 - [One Sad Paragraph: How Emotional Context Steers Your AI Agent](https://smarterarticles.co.uk/one-sad-paragraph-how-emotional-context-steers-your-ai-agent?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Two Minutes a Week](https://dev.to/rawveg/two-minutes-a-week-4ba6)
 - [Facial Recognition in Shops: Who Answers for the Four-Second Alert](https://smarterarticles.co.uk/facial-recognition-in-shops-who-answers-for-the-four-second-alert?pk_campaign=rss-feed)
 - [The Unproven Cure](https://dev.to/rawveg/the-unproven-cure-15i7)
-- [Rehired by the Machine That Fired You: How AI Boomerangs Work](https://smarterarticles.co.uk/rehired-by-the-machine-that-fired-you-how-ai-boomerangs-work?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
