@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Real Grief for Simulated Friends: What AI Companions Do to Us](https://smarterarticles.co.uk/real-grief-for-simulated-friends-what-ai-companions-do-to-us?pk_campaign=rss-feed)
 - [Milestones](https://dev.to/rawveg/milestones-155l)
 - [Tasmania&#39;s AI Facilities: A Call for Transparency and Oversight - SmarterArticles S1E33](https://dev.to/rawveg/tasmanias-ai-facilities-a-call-for-transparency-and-oversight-smarterarticles-s1e33-19l3)
 - [Fruit Love Island and Dickens](https://dev.to/rawveg/fruit-love-island-and-dickens-15g6)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [AI at Work: Why Nobody Needs You Anymore](https://smarterarticles.co.uk/ai-at-work-why-nobody-needs-you-anymore?pk_campaign=rss-feed)
 - [Two Minutes a Week](https://dev.to/rawveg/two-minutes-a-week-4ba6)
 - [Facial Recognition in Shops: Who Answers for the Four-Second Alert](https://smarterarticles.co.uk/facial-recognition-in-shops-who-answers-for-the-four-second-alert?pk_campaign=rss-feed)
-- [The Unproven Cure](https://dev.to/rawveg/the-unproven-cure-15i7)
 <!-- BLOG-POST-LIST:END -->
