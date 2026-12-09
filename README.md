@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [The Mata Hari Machine: How AI Companions Are Rewriting Espionage](https://smarterarticles.co.uk/the-mata-hari-machine-how-ai-companions-are-rewriting-espionage?pk_campaign=rss-feed)
 - [Social Junk Food](https://dev.to/rawveg/social-junk-food-49c)
 - [Real Grief for Simulated Friends: What AI Companions Do to Us](https://smarterarticles.co.uk/real-grief-for-simulated-friends-what-ai-companions-do-to-us?pk_campaign=rss-feed)
 - [Milestones](https://dev.to/rawveg/milestones-155l)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Housefishing: The Deceptive Side of Rental Listings - SmarterArticles S1E32](https://dev.to/rawveg/housefishing-the-deceptive-side-of-rental-listings-smarterarticles-s1e32-3i3)
 - [Rejected in Thirty Seconds](https://dev.to/rawveg/rejected-in-thirty-seconds-1f6n)
 - [AI at Work: Why Nobody Needs You Anymore](https://smarterarticles.co.uk/ai-at-work-why-nobody-needs-you-anymore?pk_campaign=rss-feed)
-- [Two Minutes a Week](https://dev.to/rawveg/two-minutes-a-week-4ba6)
 <!-- BLOG-POST-LIST:END -->
