@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [One Data Centre, 100,000 Homes: Why New Houses Cannot Get Power](https://smarterarticles.co.uk/one-data-centre-100-000-homes-why-new-houses-cannot-get-power?pk_campaign=rss-feed)
 - [Dolly Parton and the Tribute Flood](https://dev.to/rawveg/dolly-parton-and-the-tribute-flood-3eb9)
 - [The Mata Hari Machine: How AI Companions Are Rewriting Espionage](https://smarterarticles.co.uk/the-mata-hari-machine-how-ai-companions-are-rewriting-espionage?pk_campaign=rss-feed)
 - [Social Junk Food](https://dev.to/rawveg/social-junk-food-49c)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [AI Writes the Police Report](https://dev.to/rawveg/ai-writes-the-police-report-1e25)
 - [AI Helped You Make It: Why Your Work Feels Less Yours](https://smarterarticles.co.uk/ai-helped-you-make-it-why-your-work-feels-less-yours?pk_campaign=rss-feed)
 - [Housefishing: The Deceptive Side of Rental Listings - SmarterArticles S1E32](https://dev.to/rawveg/housefishing-the-deceptive-side-of-rental-listings-smarterarticles-s1e32-3i3)
-- [Rejected in Thirty Seconds](https://dev.to/rawveg/rejected-in-thirty-seconds-1f6n)
 <!-- BLOG-POST-LIST:END -->
