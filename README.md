@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [The Hundred Dollar Dossier: AI Ends the Age of Practical Obscurity](https://smarterarticles.co.uk/the-hundred-dollar-dossier-ai-ends-the-age-of-practical-obscurity?pk_campaign=rss-feed)
 - [The Value of Your Absence](https://dev.to/rawveg/the-value-of-your-absence-29i6)
 - [The Cheapest Accommodation: How AI Became the Only Option for Disabled Workers](https://smarterarticles.co.uk/the-cheapest-accommodation-how-ai-became-the-only-option-for-disabled-workers?pk_campaign=rss-feed)
 - [The Price of Dread Collapsed](https://dev.to/rawveg/the-price-of-dread-collapsed-6pp)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Fourteen Days to Object](https://dev.to/rawveg/fourteen-days-to-object-3c7e)
 - [AI Takes the Meaning First: The Harm Before the Job Loss](https://smarterarticles.co.uk/ai-takes-the-meaning-first-the-harm-before-the-job-loss?pk_campaign=rss-feed)
 - [The Camouflage Hoodie](https://dev.to/rawveg/the-camouflage-hoodie-2ij9)
-- [Your Expertise Is Now a Commodity: What the Upwork Data Reveals](https://smarterarticles.co.uk/your-expertise-is-now-a-commodity-what-the-upwork-data-reveals?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
