@@ -15,24 +15,16 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
-- [The Hundred Dollar Dossier: AI Ends the Age of Practical Obscurity](https://smarterarticles.co.uk/the-hundred-dollar-dossier-ai-ends-the-age-of-practical-obscurity?pk_campaign=rss-feed)
 - [The Value of Your Absence](https://dev.to/rawveg/the-value-of-your-absence-29i6)
-- [The Cheapest Accommodation: How AI Became the Only Option for Disabled Workers](https://smarterarticles.co.uk/the-cheapest-accommodation-how-ai-became-the-only-option-for-disabled-workers?pk_campaign=rss-feed)
 - [The Price of Dread Collapsed](https://dev.to/rawveg/the-price-of-dread-collapsed-6pp)
-- [One Data Centre, 100,000 Homes: Why New Houses Cannot Get Power](https://smarterarticles.co.uk/one-data-centre-100-000-homes-why-new-houses-cannot-get-power?pk_campaign=rss-feed)
 - [Dolly Parton and the Tribute Flood](https://dev.to/rawveg/dolly-parton-and-the-tribute-flood-3eb9)
-- [The Mata Hari Machine: How AI Companions Are Rewriting Espionage](https://smarterarticles.co.uk/the-mata-hari-machine-how-ai-companions-are-rewriting-espionage?pk_campaign=rss-feed)
 - [Social Junk Food](https://dev.to/rawveg/social-junk-food-49c)
-- [Real Grief for Simulated Friends: What AI Companions Do to Us](https://smarterarticles.co.uk/real-grief-for-simulated-friends-what-ai-companions-do-to-us?pk_campaign=rss-feed)
 - [Milestones](https://dev.to/rawveg/milestones-155l)
 - [Tasmania&#39;s AI Facilities: A Call for Transparency and Oversight - SmarterArticles S1E33](https://dev.to/rawveg/tasmanias-ai-facilities-a-call-for-transparency-and-oversight-smarterarticles-s1e33-19l3)
 - [Fruit Love Island and Dickens](https://dev.to/rawveg/fruit-love-island-and-dickens-15g6)
-- [One Sad Paragraph: How Emotional Context Steers Your AI Agent](https://smarterarticles.co.uk/one-sad-paragraph-how-emotional-context-steers-your-ai-agent?pk_campaign=rss-feed)
 - [The Redundant Expert](https://dev.to/rawveg/the-redundant-expert-bmg)
-- [Confess and Pay: How AI Disclosure Became a Reputational Fine](https://smarterarticles.co.uk/confess-and-pay-how-ai-disclosure-became-a-reputational-fine?pk_campaign=rss-feed)
 - [Landlord of the AI Economy](https://dev.to/rawveg/landlord-of-the-ai-economy-58lh)
-- [The Output Standard: Better AI Artefacts, Worse Human Thinkers](https://smarterarticles.co.uk/the-output-standard-better-ai-artefacts-worse-human-thinkers?pk_campaign=rss-feed)
 - [Fourteen Days to Object](https://dev.to/rawveg/fourteen-days-to-object-3c7e)
-- [AI Takes the Meaning First: The Harm Before the Job Loss](https://smarterarticles.co.uk/ai-takes-the-meaning-first-the-harm-before-the-job-loss?pk_campaign=rss-feed)
 - [The Camouflage Hoodie](https://dev.to/rawveg/the-camouflage-hoodie-2ij9)
+- [AI Writes the Police Report](https://dev.to/rawveg/ai-writes-the-police-report-1e25)
 <!-- BLOG-POST-LIST:END -->
