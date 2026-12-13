@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Indian Protests Did Not Stop the Data Centres](https://dev.to/rawveg/indian-protests-did-not-stop-the-data-centres-1m9n)
 - [Watching AI Erodes Judgement: The Quiet Collapse of Human Oversight](https://smarterarticles.co.uk/watching-ai-erodes-judgement-the-quiet-collapse-of-human-oversight?pk_campaign=rss-feed)
 - [Dismissed Before Dawn](https://dev.to/rawveg/dismissed-before-dawn-dej)
 - [The Hundred Dollar Dossier: AI Ends the Age of Practical Obscurity](https://smarterarticles.co.uk/the-hundred-dollar-dossier-ai-ends-the-age-of-practical-obscurity?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Confess and Pay: How AI Disclosure Became a Reputational Fine](https://smarterarticles.co.uk/confess-and-pay-how-ai-disclosure-became-a-reputational-fine?pk_campaign=rss-feed)
 - [Landlord of the AI Economy](https://dev.to/rawveg/landlord-of-the-ai-economy-58lh)
 - [The Output Standard: Better AI Artefacts, Worse Human Thinkers](https://smarterarticles.co.uk/the-output-standard-better-ai-artefacts-worse-human-thinkers?pk_campaign=rss-feed)
-- [Fourteen Days to Object](https://dev.to/rawveg/fourteen-days-to-object-3c7e)
 <!-- BLOG-POST-LIST:END -->
