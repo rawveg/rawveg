@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Your Face Is Not Yours](https://dev.to/rawveg/your-face-is-not-yours-424g)
 - [Politeness Is a Security Risk: Why Every Reply Feeds the Profiling Machine](https://smarterarticles.co.uk/politeness-is-a-security-risk-why-every-reply-feeds-the-profiling-machine?pk_campaign=rss-feed)
 - [Indian Protests Did Not Stop the Data Centres](https://dev.to/rawveg/indian-protests-did-not-stop-the-data-centres-1m9n)
 - [Watching AI Erodes Judgement: The Quiet Collapse of Human Oversight](https://smarterarticles.co.uk/watching-ai-erodes-judgement-the-quiet-collapse-of-human-oversight?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [One Sad Paragraph: How Emotional Context Steers Your AI Agent](https://smarterarticles.co.uk/one-sad-paragraph-how-emotional-context-steers-your-ai-agent?pk_campaign=rss-feed)
 - [The Redundant Expert](https://dev.to/rawveg/the-redundant-expert-bmg)
 - [Confess and Pay: How AI Disclosure Became a Reputational Fine](https://smarterarticles.co.uk/confess-and-pay-how-ai-disclosure-became-a-reputational-fine?pk_campaign=rss-feed)
-- [Landlord of the AI Economy](https://dev.to/rawveg/landlord-of-the-ai-economy-58lh)
 <!-- BLOG-POST-LIST:END -->
