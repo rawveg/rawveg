@@ -16,8 +16,8 @@ Here are some ideas to get you started:
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
 - [The Transparency Trap: Why AI Explanations Make Unjust Decisions Feel Fair](https://smarterarticles.co.uk/the-transparency-trap-why-ai-explanations-make-unjust-decisions-feel-fair?pk_campaign=rss-feed)
-- [The Fraud Nobody Counts](https://dev.to/rawveg/the-fraud-nobody-counts-21m3)
 - [How Budget Gift Guides Exploit Holiday Anxiety](https://dev.to/rawveg/how-budget-gift-guides-exploit-holiday-anxiety-1a5c)
+- [The Fraud Nobody Counts](https://dev.to/rawveg/the-fraud-nobody-counts-21m3)
 - [AI Works for Disabled Workers: That Is Exactly the Problem](https://smarterarticles.co.uk/ai-works-for-disabled-workers-that-is-exactly-the-problem?pk_campaign=rss-feed)
 - [The Gruffalo Returns: A Tale of Creativity and AI Challenges - SmarterArticles S1E34](https://dev.to/rawveg/the-gruffalo-returns-a-tale-of-creativity-and-ai-challenges-smarterarticles-s1e34-19jk)
 - [Your Face Is Not Yours](https://dev.to/rawveg/your-face-is-not-yours-424g)
