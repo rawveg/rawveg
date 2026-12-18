@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Deepfakes Did Not Steal Your Face](https://dev.to/rawveg/deepfakes-did-not-steal-your-face-2f30)
 - [The Manuscript Nobody Can Vouch For: Publishing Cannot Tell Human From Machine](https://smarterarticles.co.uk/the-manuscript-nobody-can-vouch-for-publishing-cannot-tell-human-from-machine?pk_campaign=rss-feed)
 - [AI Agents Did Not Invent a Secret Language](https://dev.to/rawveg/ai-agents-did-not-invent-a-secret-language-1d51)
 - [More Confident, Less Ownership: What AI Does to Creators and Judges](https://smarterarticles.co.uk/more-confident-less-ownership-what-ai-does-to-creators-and-judges?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [The Cheapest Accommodation: How AI Became the Only Option for Disabled Workers](https://smarterarticles.co.uk/the-cheapest-accommodation-how-ai-became-the-only-option-for-disabled-workers?pk_campaign=rss-feed)
 - [The Price of Dread Collapsed](https://dev.to/rawveg/the-price-of-dread-collapsed-6pp)
 - [One Data Centre, 100,000 Homes: Why New Houses Cannot Get Power](https://smarterarticles.co.uk/one-data-centre-100-000-homes-why-new-houses-cannot-get-power?pk_campaign=rss-feed)
-- [Dolly Parton and the Tribute Flood](https://dev.to/rawveg/dolly-parton-and-the-tribute-flood-3eb9)
 <!-- BLOG-POST-LIST:END -->
