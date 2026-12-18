@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [The Manuscript Nobody Can Vouch For: Publishing Cannot Tell Human From Machine](https://smarterarticles.co.uk/the-manuscript-nobody-can-vouch-for-publishing-cannot-tell-human-from-machine?pk_campaign=rss-feed)
 - [AI Agents Did Not Invent a Secret Language](https://dev.to/rawveg/ai-agents-did-not-invent-a-secret-language-1d51)
 - [More Confident, Less Ownership: What AI Does to Creators and Judges](https://smarterarticles.co.uk/more-confident-less-ownership-what-ai-does-to-creators-and-judges?pk_campaign=rss-feed)
 - [Meta Built Face Recognition for Smart Glasses](https://dev.to/rawveg/meta-built-face-recognition-for-smart-glasses-2j8a)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [The Price of Dread Collapsed](https://dev.to/rawveg/the-price-of-dread-collapsed-6pp)
 - [One Data Centre, 100,000 Homes: Why New Houses Cannot Get Power](https://smarterarticles.co.uk/one-data-centre-100-000-homes-why-new-houses-cannot-get-power?pk_campaign=rss-feed)
 - [Dolly Parton and the Tribute Flood](https://dev.to/rawveg/dolly-parton-and-the-tribute-flood-3eb9)
-- [The Mata Hari Machine: How AI Companions Are Rewriting Espionage](https://smarterarticles.co.uk/the-mata-hari-machine-how-ai-companions-are-rewriting-espionage?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
