@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Too Average to Be Real](https://dev.to/rawveg/too-average-to-be-real-324i)
 - [The Companion That Never Disagrees: How AI Erodes Human Empathy](https://smarterarticles.co.uk/the-companion-that-never-disagrees-how-ai-erodes-human-empathy?pk_campaign=rss-feed)
 - [Deepfakes Did Not Steal Your Face](https://dev.to/rawveg/deepfakes-did-not-steal-your-face-2f30)
 - [The Manuscript Nobody Can Vouch For: Publishing Cannot Tell Human From Machine](https://smarterarticles.co.uk/the-manuscript-nobody-can-vouch-for-publishing-cannot-tell-human-from-machine?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [The Hundred Dollar Dossier: AI Ends the Age of Practical Obscurity](https://smarterarticles.co.uk/the-hundred-dollar-dossier-ai-ends-the-age-of-practical-obscurity?pk_campaign=rss-feed)
 - [The Value of Your Absence](https://dev.to/rawveg/the-value-of-your-absence-29i6)
 - [The Cheapest Accommodation: How AI Became the Only Option for Disabled Workers](https://smarterarticles.co.uk/the-cheapest-accommodation-how-ai-became-the-only-option-for-disabled-workers?pk_campaign=rss-feed)
-- [The Price of Dread Collapsed](https://dev.to/rawveg/the-price-of-dread-collapsed-6pp)
 <!-- BLOG-POST-LIST:END -->
