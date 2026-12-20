@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Three Years to Adopt, One Summer to Undo](https://dev.to/rawveg/three-years-to-adopt-one-summer-to-undo-4j94)
 - [Moral Deskilling: How AI Quietly Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide?pk_campaign=rss-feed)
 - [Too Average to Be Real](https://dev.to/rawveg/too-average-to-be-real-324i)
 - [The Companion That Never Disagrees: How AI Erodes Human Empathy](https://smarterarticles.co.uk/the-companion-that-never-disagrees-how-ai-erodes-human-empathy?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Watching AI Erodes Judgement: The Quiet Collapse of Human Oversight](https://smarterarticles.co.uk/watching-ai-erodes-judgement-the-quiet-collapse-of-human-oversight?pk_campaign=rss-feed)
 - [Dismissed Before Dawn](https://dev.to/rawveg/dismissed-before-dawn-dej)
 - [The Hundred Dollar Dossier: AI Ends the Age of Practical Obscurity](https://smarterarticles.co.uk/the-hundred-dollar-dossier-ai-ends-the-age-of-practical-obscurity?pk_campaign=rss-feed)
-- [The Value of Your Absence](https://dev.to/rawveg/the-value-of-your-absence-29i6)
 <!-- BLOG-POST-LIST:END -->
