@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [The Counterfeit Queue: AI Agents Between Citizens and the Welfare State](https://smarterarticles.co.uk/the-counterfeit-queue-ai-agents-between-citizens-and-the-welfare-state?pk_campaign=rss-feed)
 - [Three Years to Adopt, One Summer to Undo](https://dev.to/rawveg/three-years-to-adopt-one-summer-to-undo-4j94)
 - [Moral Deskilling: How AI Quietly Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide?pk_campaign=rss-feed)
 - [Too Average to Be Real](https://dev.to/rawveg/too-average-to-be-real-324i)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Indian Protests Did Not Stop the Data Centres](https://dev.to/rawveg/indian-protests-did-not-stop-the-data-centres-1m9n)
 - [Watching AI Erodes Judgement: The Quiet Collapse of Human Oversight](https://smarterarticles.co.uk/watching-ai-erodes-judgement-the-quiet-collapse-of-human-oversight?pk_campaign=rss-feed)
 - [Dismissed Before Dawn](https://dev.to/rawveg/dismissed-before-dawn-dej)
-- [The Hundred Dollar Dossier: AI Ends the Age of Practical Obscurity](https://smarterarticles.co.uk/the-hundred-dollar-dossier-ai-ends-the-age-of-practical-obscurity?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
