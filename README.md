@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Romance Fraud Targets Gen Z](https://dev.to/rawveg/romance-fraud-targets-gen-z-3e8o)
 - [The Counterfeit Queue: AI Agents Between Citizens and the Welfare State](https://smarterarticles.co.uk/the-counterfeit-queue-ai-agents-between-citizens-and-the-welfare-state?pk_campaign=rss-feed)
 - [Three Years to Adopt, One Summer to Undo](https://dev.to/rawveg/three-years-to-adopt-one-summer-to-undo-4j94)
 - [Moral Deskilling: How AI Quietly Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Politeness Is a Security Risk: Why Every Reply Feeds the Profiling Machine](https://smarterarticles.co.uk/politeness-is-a-security-risk-why-every-reply-feeds-the-profiling-machine?pk_campaign=rss-feed)
 - [Indian Protests Did Not Stop the Data Centres](https://dev.to/rawveg/indian-protests-did-not-stop-the-data-centres-1m9n)
 - [Watching AI Erodes Judgement: The Quiet Collapse of Human Oversight](https://smarterarticles.co.uk/watching-ai-erodes-judgement-the-quiet-collapse-of-human-oversight?pk_campaign=rss-feed)
-- [Dismissed Before Dawn](https://dev.to/rawveg/dismissed-before-dawn-dej)
 <!-- BLOG-POST-LIST:END -->
