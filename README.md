@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Your AI Colleague Is Not a Colleague: Naming Erodes Oversight](https://smarterarticles.co.uk/your-ai-colleague-is-not-a-colleague-naming-erodes-oversight?pk_campaign=rss-feed)
 - [The Vanished Hello](https://dev.to/rawveg/the-vanished-hello-2f7m)
 - [The Millimetre on the Screen: What Machine Officiating Decides for Us](https://smarterarticles.co.uk/the-millimetre-on-the-screen-what-machine-officiating-decides-for-us?pk_campaign=rss-feed)
 - [Navigating Authorship in the Age of AI: A Cautionary Tale - SmarterArticles S1E35](https://dev.to/rawveg/navigating-authorship-in-the-age-of-ai-a-cautionary-tale-smarterarticles-s1e35-36b8)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [The Fraud Nobody Counts](https://dev.to/rawveg/the-fraud-nobody-counts-21m3)
 - [AI Works for Disabled Workers: That Is Exactly the Problem](https://smarterarticles.co.uk/ai-works-for-disabled-workers-that-is-exactly-the-problem?pk_campaign=rss-feed)
 - [The Gruffalo Returns: A Tale of Creativity and AI Challenges - SmarterArticles S1E34](https://dev.to/rawveg/the-gruffalo-returns-a-tale-of-creativity-and-ai-challenges-smarterarticles-s1e34-19jk)
-- [Your Face Is Not Yours](https://dev.to/rawveg/your-face-is-not-yours-424g)
 <!-- BLOG-POST-LIST:END -->
