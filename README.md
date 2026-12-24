@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Fifteen Jobs on Brick Lane](https://dev.to/rawveg/fifteen-jobs-on-brick-lane-3ele)
 - [The Flat Honesty Curve: Bigger AI Learns to Lie Better](https://smarterarticles.co.uk/the-flat-honesty-curve-bigger-ai-learns-to-lie-better?pk_campaign=rss-feed)
 - [220 Per Cent More Code](https://dev.to/rawveg/220-per-cent-more-code-24b3)
 - [Your AI Colleague Is Not a Colleague: Naming Erodes Oversight](https://smarterarticles.co.uk/your-ai-colleague-is-not-a-colleague-naming-erodes-oversight?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Meta Built Face Recognition for Smart Glasses](https://dev.to/rawveg/meta-built-face-recognition-for-smart-glasses-2j8a)
 - [The Transparency Trap: Why AI Explanations Make Unjust Decisions Feel Fair](https://smarterarticles.co.uk/the-transparency-trap-why-ai-explanations-make-unjust-decisions-feel-fair?pk_campaign=rss-feed)
 - [How Budget Gift Guides Exploit Holiday Anxiety](https://dev.to/rawveg/how-budget-gift-guides-exploit-holiday-anxiety-1a5c)
-- [The Fraud Nobody Counts](https://dev.to/rawveg/the-fraud-nobody-counts-21m3)
 <!-- BLOG-POST-LIST:END -->
