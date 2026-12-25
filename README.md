@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Guilty Until Proven Human: How AI Detectors Convict Innocent Writers](https://smarterarticles.co.uk/guilty-until-proven-human-how-ai-detectors-convict-innocent-writers?pk_campaign=rss-feed)
 - [Fifteen Jobs on Brick Lane](https://dev.to/rawveg/fifteen-jobs-on-brick-lane-3ele)
 - [The Flat Honesty Curve: Bigger AI Learns to Lie Better](https://smarterarticles.co.uk/the-flat-honesty-curve-bigger-ai-learns-to-lie-better?pk_campaign=rss-feed)
 - [220 Per Cent More Code](https://dev.to/rawveg/220-per-cent-more-code-24b3)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [More Confident, Less Ownership: What AI Does to Creators and Judges](https://smarterarticles.co.uk/more-confident-less-ownership-what-ai-does-to-creators-and-judges?pk_campaign=rss-feed)
 - [Meta Built Face Recognition for Smart Glasses](https://dev.to/rawveg/meta-built-face-recognition-for-smart-glasses-2j8a)
 - [The Transparency Trap: Why AI Explanations Make Unjust Decisions Feel Fair](https://smarterarticles.co.uk/the-transparency-trap-why-ai-explanations-make-unjust-decisions-feel-fair?pk_campaign=rss-feed)
-- [How Budget Gift Guides Exploit Holiday Anxiety](https://dev.to/rawveg/how-budget-gift-guides-exploit-holiday-anxiety-1a5c)
 <!-- BLOG-POST-LIST:END -->
