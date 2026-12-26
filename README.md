@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Too Fluent to Be Believed: The Writers AI Detectors Accuse](https://smarterarticles.co.uk/too-fluent-to-be-believed-the-writers-ai-detectors-accuse?pk_campaign=rss-feed)
 - [Ten Thousand Tasmanians Said Wait](https://dev.to/rawveg/ten-thousand-tasmanians-said-wait-1m5c)
 - [Guilty Until Proven Human: How AI Detectors Convict Innocent Writers](https://smarterarticles.co.uk/guilty-until-proven-human-how-ai-detectors-convict-innocent-writers?pk_campaign=rss-feed)
 - [Fifteen Jobs on Brick Lane](https://dev.to/rawveg/fifteen-jobs-on-brick-lane-3ele)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [The Manuscript Nobody Can Vouch For: Publishing Cannot Tell Human From Machine](https://smarterarticles.co.uk/the-manuscript-nobody-can-vouch-for-publishing-cannot-tell-human-from-machine?pk_campaign=rss-feed)
 - [AI Agents Did Not Invent a Secret Language](https://dev.to/rawveg/ai-agents-did-not-invent-a-secret-language-1d51)
 - [More Confident, Less Ownership: What AI Does to Creators and Judges](https://smarterarticles.co.uk/more-confident-less-ownership-what-ai-does-to-creators-and-judges?pk_campaign=rss-feed)
-- [Meta Built Face Recognition for Smart Glasses](https://dev.to/rawveg/meta-built-face-recognition-for-smart-glasses-2j8a)
 <!-- BLOG-POST-LIST:END -->
