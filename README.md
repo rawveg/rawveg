@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Explainability Debt: The Interest on Decisions Nobody Can Account For](https://smarterarticles.co.uk/explainability-debt-the-interest-on-decisions-nobody-can-account-for?pk_campaign=rss-feed)
 - [Unveiled by a Prompt](https://dev.to/rawveg/unveiled-by-a-prompt-4ie5)
 - [Too Fluent to Be Believed: The Writers AI Detectors Accuse](https://smarterarticles.co.uk/too-fluent-to-be-believed-the-writers-ai-detectors-accuse?pk_campaign=rss-feed)
 - [Ten Thousand Tasmanians Said Wait](https://dev.to/rawveg/ten-thousand-tasmanians-said-wait-1m5c)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [The Companion That Never Disagrees: How AI Erodes Human Empathy](https://smarterarticles.co.uk/the-companion-that-never-disagrees-how-ai-erodes-human-empathy?pk_campaign=rss-feed)
 - [Deepfakes Did Not Steal Your Face](https://dev.to/rawveg/deepfakes-did-not-steal-your-face-2f30)
 - [The Manuscript Nobody Can Vouch For: Publishing Cannot Tell Human From Machine](https://smarterarticles.co.uk/the-manuscript-nobody-can-vouch-for-publishing-cannot-tell-human-from-machine?pk_campaign=rss-feed)
-- [AI Agents Did Not Invent a Secret Language](https://dev.to/rawveg/ai-agents-did-not-invent-a-secret-language-1d51)
 <!-- BLOG-POST-LIST:END -->
