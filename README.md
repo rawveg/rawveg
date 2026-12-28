@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [The Label Nobody Built: Why AI Music Goes Unmarked](https://smarterarticles.co.uk/the-label-nobody-built-why-ai-music-goes-unmarked?pk_campaign=rss-feed)
 - [Labels Will Not Stop Housefishing](https://dev.to/rawveg/labels-will-not-stop-housefishing-1gkd)
 - [Explainability Debt: The Interest on Decisions Nobody Can Account For](https://smarterarticles.co.uk/explainability-debt-the-interest-on-decisions-nobody-can-account-for?pk_campaign=rss-feed)
 - [Unveiled by a Prompt](https://dev.to/rawveg/unveiled-by-a-prompt-4ie5)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Moral Deskilling: How AI Quietly Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide?pk_campaign=rss-feed)
 - [Too Average to Be Real](https://dev.to/rawveg/too-average-to-be-real-324i)
 - [The Companion That Never Disagrees: How AI Erodes Human Empathy](https://smarterarticles.co.uk/the-companion-that-never-disagrees-how-ai-erodes-human-empathy?pk_campaign=rss-feed)
-- [Deepfakes Did Not Steal Your Face](https://dev.to/rawveg/deepfakes-did-not-steal-your-face-2f30)
 <!-- BLOG-POST-LIST:END -->
