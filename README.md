@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [AI Has a Nutrition Label Now: Nobody Has to Print It](https://smarterarticles.co.uk/ai-has-a-nutrition-label-now-nobody-has-to-print-it?pk_campaign=rss-feed)
 - [Your Commits Are for Sale. Who owns the code? - SmarterArticles S1E36](https://dev.to/rawveg/your-commits-are-for-sale-who-owns-the-code-smarterarticles-s1e36-4d09)
 - [AI Drones and Police Warnings](https://dev.to/rawveg/ai-drones-and-police-warnings-418e)
 - [The Label Nobody Built: Why AI Music Goes Unmarked](https://smarterarticles.co.uk/the-label-nobody-built-why-ai-music-goes-unmarked?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Romance Fraud Targets Gen Z](https://dev.to/rawveg/romance-fraud-targets-gen-z-3e8o)
 - [The Counterfeit Queue: AI Agents Between Citizens and the Welfare State](https://smarterarticles.co.uk/the-counterfeit-queue-ai-agents-between-citizens-and-the-welfare-state?pk_campaign=rss-feed)
 - [Three Years to Adopt, One Summer to Undo](https://dev.to/rawveg/three-years-to-adopt-one-summer-to-undo-4j94)
-- [Moral Deskilling: How AI Quietly Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
