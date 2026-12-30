@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [The Illusion of Transparency: Why AI Explanations Can Make Us Less Safe](https://smarterarticles.co.uk/the-illusion-of-transparency-why-ai-explanations-can-make-us-less-safe?pk_campaign=rss-feed)
 - [The Loneliness Divide](https://dev.to/rawveg/the-loneliness-divide-493)
 - [AI Has a Nutrition Label Now: Nobody Has to Print It](https://smarterarticles.co.uk/ai-has-a-nutrition-label-now-nobody-has-to-print-it?pk_campaign=rss-feed)
 - [Your Commits Are for Sale. Who owns the code? - SmarterArticles S1E36](https://dev.to/rawveg/your-commits-are-for-sale-who-owns-the-code-smarterarticles-s1e36-4d09)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [The Millimetre on the Screen: What Machine Officiating Decides for Us](https://smarterarticles.co.uk/the-millimetre-on-the-screen-what-machine-officiating-decides-for-us?pk_campaign=rss-feed)
 - [Navigating Authorship in the Age of AI: A Cautionary Tale - SmarterArticles S1E35](https://dev.to/rawveg/navigating-authorship-in-the-age-of-ai-a-cautionary-tale-smarterarticles-s1e35-36b8)
 - [Romance Fraud Targets Gen Z](https://dev.to/rawveg/romance-fraud-targets-gen-z-3e8o)
-- [The Counterfeit Queue: AI Agents Between Citizens and the Welfare State](https://smarterarticles.co.uk/the-counterfeit-queue-ai-agents-between-citizens-and-the-welfare-state?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
