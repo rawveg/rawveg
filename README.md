@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [The Experiment Already Running](https://dev.to/rawveg/the-experiment-already-running-3afh)
 - [The Illusion of Transparency: Why AI Explanations Can Make Us Less Safe](https://smarterarticles.co.uk/the-illusion-of-transparency-why-ai-explanations-can-make-us-less-safe?pk_campaign=rss-feed)
 - [The Loneliness Divide](https://dev.to/rawveg/the-loneliness-divide-493)
 - [AI Has a Nutrition Label Now: Nobody Has to Print It](https://smarterarticles.co.uk/ai-has-a-nutrition-label-now-nobody-has-to-print-it?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [The Vanished Hello](https://dev.to/rawveg/the-vanished-hello-2f7m)
 - [The Millimetre on the Screen: What Machine Officiating Decides for Us](https://smarterarticles.co.uk/the-millimetre-on-the-screen-what-machine-officiating-decides-for-us?pk_campaign=rss-feed)
 - [Navigating Authorship in the Age of AI: A Cautionary Tale - SmarterArticles S1E35](https://dev.to/rawveg/navigating-authorship-in-the-age-of-ai-a-cautionary-tale-smarterarticles-s1e35-36b8)
-- [Romance Fraud Targets Gen Z](https://dev.to/rawveg/romance-fraud-targets-gen-z-3e8o)
 <!-- BLOG-POST-LIST:END -->
