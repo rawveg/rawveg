@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Installed Is Not Invited: The AI Tools Reading Your Other Logins](https://smarterarticles.co.uk/installed-is-not-invited-the-ai-tools-reading-your-other-logins?pk_campaign=rss-feed)
 - [The Experiment Already Running](https://dev.to/rawveg/the-experiment-already-running-3afh)
 - [The Illusion of Transparency: Why AI Explanations Can Make Us Less Safe](https://smarterarticles.co.uk/the-illusion-of-transparency-why-ai-explanations-can-make-us-less-safe?pk_campaign=rss-feed)
 - [The Loneliness Divide](https://dev.to/rawveg/the-loneliness-divide-493)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Your AI Colleague Is Not a Colleague: Naming Erodes Oversight](https://smarterarticles.co.uk/your-ai-colleague-is-not-a-colleague-naming-erodes-oversight?pk_campaign=rss-feed)
 - [The Vanished Hello](https://dev.to/rawveg/the-vanished-hello-2f7m)
 - [The Millimetre on the Screen: What Machine Officiating Decides for Us](https://smarterarticles.co.uk/the-millimetre-on-the-screen-what-machine-officiating-decides-for-us?pk_campaign=rss-feed)
-- [Navigating Authorship in the Age of AI: A Cautionary Tale - SmarterArticles S1E35](https://dev.to/rawveg/navigating-authorship-in-the-age-of-ai-a-cautionary-tale-smarterarticles-s1e35-36b8)
 <!-- BLOG-POST-LIST:END -->
