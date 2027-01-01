@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [AI and the Jobs Never Posted](https://dev.to/rawveg/ai-and-the-jobs-never-posted-4559)
 - [AI Toys That Talk Back: What Companies Owe Young Children](https://smarterarticles.co.uk/ai-toys-that-talk-back-what-companies-owe-young-children?pk_campaign=rss-feed)
 - [Most Americans Fear AI Extinction](https://dev.to/rawveg/most-americans-fear-ai-extinction-556l)
 - [Installed Is Not Invited: The AI Tools Reading Your Other Logins](https://smarterarticles.co.uk/installed-is-not-invited-the-ai-tools-reading-your-other-logins?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Fifteen Jobs on Brick Lane](https://dev.to/rawveg/fifteen-jobs-on-brick-lane-3ele)
 - [The Flat Honesty Curve: Bigger AI Learns to Lie Better](https://smarterarticles.co.uk/the-flat-honesty-curve-bigger-ai-learns-to-lie-better?pk_campaign=rss-feed)
 - [220 Per Cent More Code](https://dev.to/rawveg/220-per-cent-more-code-24b3)
-- [Your AI Colleague Is Not a Colleague: Naming Erodes Oversight](https://smarterarticles.co.uk/your-ai-colleague-is-not-a-colleague-naming-erodes-oversight?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
