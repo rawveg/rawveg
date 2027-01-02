@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Latest Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Digital Natives Are Not Fraud-Proof](https://dev.to/rawveg/digital-natives-are-not-fraud-proof-4k0f)
 - [AI Farm Advice Nobody Checked: Who Pays When Crops Die](https://smarterarticles.co.uk/ai-farm-advice-nobody-checked-who-pays-when-crops-die?pk_campaign=rss-feed)
 - [AI and the Jobs Never Posted](https://dev.to/rawveg/ai-and-the-jobs-never-posted-4559)
 - [AI Toys That Talk Back: What Companies Owe Young Children](https://smarterarticles.co.uk/ai-toys-that-talk-back-what-companies-owe-young-children?pk_campaign=rss-feed)
@@ -34,5 +35,4 @@ Here are some ideas to get you started:
 - [Ten Thousand Tasmanians Said Wait](https://dev.to/rawveg/ten-thousand-tasmanians-said-wait-1m5c)
 - [Guilty Until Proven Human: How AI Detectors Convict Innocent Writers](https://smarterarticles.co.uk/guilty-until-proven-human-how-ai-detectors-convict-innocent-writers?pk_campaign=rss-feed)
 - [Fifteen Jobs on Brick Lane](https://dev.to/rawveg/fifteen-jobs-on-brick-lane-3ele)
-- [The Flat Honesty Curve: Bigger AI Learns to Lie Better](https://smarterarticles.co.uk/the-flat-honesty-curve-bigger-ai-learns-to-lie-better?pk_campaign=rss-feed)
 <!-- BLOG-POST-LIST:END -->
